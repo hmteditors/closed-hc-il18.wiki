@@ -1,1 +1,1 @@
-244r: hard copy editing and all xml editing
+edit all text for 245r
