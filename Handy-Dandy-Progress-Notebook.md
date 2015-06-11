@@ -1,1 +1,1 @@
-edit all text for 245r
+Index scholia and edit all text for 245r
