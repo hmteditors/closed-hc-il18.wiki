@@ -1,1 +1,1 @@
-Index scholia and edit all text for 245r
+246v start fresh!! PALVIEWWWWWWW <3333
