@@ -1,1 +1,1 @@
-246v start fresh!! PALVIEWWWWWWW <3333
+247r - do the last two main and that realllllly long one. the rest of the page is A.OKE. 
