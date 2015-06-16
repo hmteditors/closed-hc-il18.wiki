@@ -1,4 +1,4 @@
-## κρονος  on 194v
+## Κρόνος  on 194v
 
 - Third scholion on the folio
 - The lemma does not exist
