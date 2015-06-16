@@ -1,1 +1,1 @@
-247r - do the last two main and that realllllly long one. the rest of the page is A.OKE. 
+248v - need to edit allllll text, but all have been indexed. 
