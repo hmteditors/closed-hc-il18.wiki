@@ -1,6 +1,6 @@
-**250r**
-- line indexing and palview has been done
+**Validation**
 
+- start with 242r
 
-**251r**
-- line indexing has been done 
+**Editing**
+- DONE
