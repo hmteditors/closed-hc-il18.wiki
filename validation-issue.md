@@ -11,3 +11,5 @@ This word failed validation because the omega should have an acute rather than a
 243r  θυμοραϊστέον in intermarginal 25
 
 246v  ευφορὰν in main 130
+
+246v χαριτῇ in main 129
