@@ -4,3 +4,4 @@ This word failed validation because the omega should have an acute rather than a
 
 
 241v   περιέληπται in main scholia 54
+243r  θυμοραϊστέον in intermarginal 25
