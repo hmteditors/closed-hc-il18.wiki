@@ -1,6 +1,6 @@
 **Validation**
 
-- start with 247r
+- start with 248v main scholion 18.166
 
 **Editing**
 - DONE
