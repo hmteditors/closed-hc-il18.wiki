@@ -13,3 +13,5 @@ This word failed validation because the omega should have an acute rather than a
 246v  ευφορὰν in main 130
 
 246v χαριτῇ in main 129
+
+247v δῶκεῖ in main text 436
