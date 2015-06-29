@@ -17,3 +17,5 @@ This word failed validation because the omega should have an acute rather than a
 247v δῶκεῖ in main text 436
 
 250r δονακῆεν in main 205
+
+205r ασθεῖσαν in main 204
