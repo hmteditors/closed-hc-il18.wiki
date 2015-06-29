@@ -18,4 +18,6 @@ This word failed validation because the omega should have an acute rather than a
 
 250r δονακῆεν in main 205
 
-205r ασθεῖσαν in main 204
+250r ασθεῖσαν in main 204
+
+250v εσθονη in main 207a
