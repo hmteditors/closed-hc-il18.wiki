@@ -6,10 +6,6 @@ This word failed validation because the omega should have an acute rather than a
 
 **Things to Check with the Professors**
 
-241v   περιέληπται in main scholia 54
-
-243r  θυμοραϊστέον in intermarginal 25
-
 246v  ευφορὰν in main 130
 
 246v χαριτῇ in main 129
