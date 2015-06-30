@@ -6,14 +6,9 @@ This word failed validation because the omega should have an acute rather than a
 
 **Things to Check with the Professors**
 
-246v  ευφορὰν in main 130
 
-246v χαριτῇ in main 129
+250r δονακῆεν in main 205  (hmt utils from δονακηεις)
 
-247v δῶκεῖ in main text 436
+250r ασθεῖσαν in main 204  fem acc sing aorist pass part of ἀείδω
 
-250r δονακῆεν in main 205
-
-250r ασθεῖσαν in main 204
-
-250v εσθονη in main 207a
+250v εσθονη in main 207a   (new word for clothing)
