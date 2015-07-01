@@ -15,8 +15,8 @@
 - Scholion is out of order; lemma is from line 189, but the scholion directly above it is from line 199
 - There is a large space in the middle of the scholion, with two matching dingbats around the space
 - Also not included in Erbse in its entirety
-- Note in Erbse alongside this section: "porph.d ad *o 18d ad *o 18 | ex. |d ad *o 18"
-- Dindorf treats this as a single scholion, with no indication of a space
-- We are currently treating this as one scholion, using a gap element in the XML edition
+- Dindorf treats this as a single scholion and includes a footnote that about ten words have been erased
+- In Comparetti, it is more clear that there was writing at one point in this gap, but it is still too difficult to see what was written 
+- We are currently treating this as one scholion, using a del element in the XML edition
 - Lemma is discussion of the division of the earth into three parts between Zeus, Poseidon, and Hades
 
