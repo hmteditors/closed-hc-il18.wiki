@@ -8,3 +8,5 @@ urn:cts:greekLit:tlg5026.hmt:18.40 (line 100)
 
 ο Αρεως: Langusage
 ο Πειρεως: Langusage 
+
+περὶ Πατροκλου: quote3
