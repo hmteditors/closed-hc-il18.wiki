@@ -14,3 +14,5 @@ urn:cts:greekLit:tlg5026.hmt:18.40 (line 100)
 τοὺς κυνηγοὺς: quote2 
 
 εστι: quote 1
+ετητυμον: quote1
+κακον: quote1
