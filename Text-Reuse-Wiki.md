@@ -10,3 +10,5 @@ urn:cts:greekLit:tlg5026.hmt:18.40 (line 100)
 ο Πειρεως: Langusage 
 
 περὶ Πατροκλου: quote3
+σκύμνος: quote1 x2
+τοὺς κυνηγοὺς: quote2 
