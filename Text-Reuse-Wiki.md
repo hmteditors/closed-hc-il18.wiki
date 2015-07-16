@@ -12,3 +12,5 @@ urn:cts:greekLit:tlg5026.hmt:18.40 (line 100)
 περὶ Πατροκλου: quote3
 σκύμνος: quote1 x2
 τοὺς κυνηγοὺς: quote2 
+
+εστι: quote 1
