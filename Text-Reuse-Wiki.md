@@ -15,5 +15,6 @@ urn:cts:greekLit:tlg5026.hmt:18.40 (line 100)
 
 εστι: quote 1
 ετητυμον: quote1
+θειον ἀγῶνα: quote1
 κακον: quote1
 ετητυμον: quote1
