@@ -18,3 +18,5 @@ urn:cts:greekLit:tlg5026.hmt:18.40 (line 100)
 θειον ἀγῶνα: quote1
 κακον: quote1
 ετητυμον: quote1
+
+154 τουτον - quote3
