@@ -20,3 +20,7 @@
 - We are currently treating this as one scholion, using a del element in the XML edition
 - Lemma is discussion of the division of the earth into three parts between Zeus, Poseidon, and Hades
 
+
+
+##83 main in 18##
+- theres a dotted diple on a comment rejecting a reading of Zeneodotus
