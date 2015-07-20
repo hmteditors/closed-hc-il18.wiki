@@ -1,3 +1,5 @@
+redoing val - start with 243r
+
 239r - dse 100%
 
 239v - dse 100%
