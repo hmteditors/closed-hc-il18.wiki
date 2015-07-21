@@ -1,4 +1,4 @@
-redoing val - start with 243r
+redoing val - start with 250v and go BACKWARDS
 
 239r - dse 100%
 
